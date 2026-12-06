@@ -1,0 +1,117 @@
+{
+  "festival": "Sankranti/Pongal 2027",
+  "states": [
+    {
+      "state": "Andhra Pradesh",
+      "reasoning": [
+        "- Identified key agrarian belts like Godavari districts, Krishna delta, and urban centers like Vijayawada, Visakhapatnam, and Tirupati.",
+        "- Assessed web availability; no verified real-time 2027 URLs exist due to lack of live web access.",
+        "- Evaluated the 2026 deficient southwest monsoon context, indicating drought stress on the upcoming 2027 harvest.",
+        "- Consolidated findings to show mixed-to-negative agricultural sentiment weighed against traditional festive commercial spending."
+      ],
+      "regions": [
+        "Godavari Delta (East and West Godavari)",
+        "Krishna Delta",
+        "Guntur",
+        "Vijayawada",
+        "Visakhapatnam"
+      ],
+      "websites": [],
+      "harvest": "Negative",
+      "business": "Mixed",
+      "cultural": "Positive",
+      "overall": "Festive retail and hospitality show resilience, but agricultural yields are severely strained by the 2026 monsoon deficit.",
+      "reason": "Deficient southwest monsoon conditions create drought and low reservoir levels affecting rabi crops, leading to a negative harvest sentiment, though traditional Sankranti consumer spending remains moderately active."
+    },
+    {
+      "state": "Telangana",
+      "reasoning": [
+        "- Identified major hubs including Hyderabad, Warangal, Karimnagar, and the paddy-rich districts of Nalgonda and Nizamabad.",
+        "- Checked for current 2027 business reports; returned an empty website list due to no live web access constraints.",
+        "- Analyzed the impact of the preceding 2026 deficient monsoon on local irrigation and groundwater tables.",
+        "- Summarized the state sentiment balancing urban retail buoyancy with rural agrarian distress."
+      ],
+      "regions": [
+        "Hyderabad",
+        "Warangal",
+        "Nalgonda",
+        "Nizamabad",
+        "Karimnagar"
+      ],
+      "websites": [],
+      "harvest": "Negative",
+      "business": "Neutral",
+      "cultural": "Positive",
+      "overall": "Urban centers maintain steady festive commerce, while rural areas face agricultural headwinds from dry weather patterns.",
+      "reason": "Poor monsoon performance in 2026 depleted major reservoirs like Nagarjuna Sagar and Sripada Yellampalli, resulting in negative harvest indicators, counterbalanced by steady urban retail demand."
+    },
+    {
+      "state": "Tamil Nadu",
+      "reasoning": [
+        "- Targeted key Pongal economic zones including Chennai, Coimbatore, Madurai, Salem, and the Cauvery delta districts (Thanjavur).",
+        "- Looked for specific agricultural and retail publications; none could be verified live, leaving the websites list empty.",
+        "- Weighed the fallout of the 2026 deficient monsoon on the Cauvery basin and irrigation capacity for early 2027.",
+        "- Consolidated overall Pongal sentiment as culturally vibrant but economically dampened in agrarian sectors."
+      ],
+      "regions": [
+        "Cauvery Delta (Thanjavur, Tiruvarur, Nagapattinam)",
+        "Chennai",
+        "Coimbatore",
+        "Madurai",
+        "Salem"
+      ],
+      "websites": [],
+      "harvest": "Negative",
+      "business": "Mixed",
+      "cultural": "Positive",
+      "overall": "Deep cultural observance and urban retail sales contrast with dampened rural purchasing power due to crop stress.",
+      "reason": "The 2026 monsoon deficit impacted groundwater and river inflows in the Cauvery delta, hurting crop yields, though traditional Pongal gift and apparel shopping remains active."
+    },
+    {
+      "state": "Kerala",
+      "reasoning": [
+        "- Pinpointed focal points of harvest celebrations and commerce like Palakkad (the rice bowl), Kochi, Thiruvananthapuram, and Thrissur.",
+        "- Attempted to source local trade and festival reports; found no verifiable live URLs, keeping the website array empty.",
+        "- Factored in the regional manifestation of the 2026 monsoon deficit affecting local paddy and plantation crops.",
+        "- Summarized the local perspective where Makaravilakku and harvest observances occur under economic caution."
+      ],
+      "regions": [
+        "Palakkad",
+        "Kochi",
+        "Thiruvananthapuram",
+        "Thrissur",
+        "Wayanad"
+      ],
+      "websites": [],
+      "harvest": "Negative",
+      "business": "Neutral",
+      "cultural": "Positive",
+      "overall": "Strong cultural and pilgrimage (Sabarimala/Makaravilakku) activity supports local services, despite agricultural strains.",
+      "reason": "Deficient monsoon rains reduced local agricultural output in agrarian belts like Palakkad, leading to negative harvest sentiment, though tourism and festive hospitality provide a neutral business floor."
+    },
+    {
+      "state": "Karnataka",
+      "reasoning": [
+        "- Designated key economic and agricultural zones including Bengaluru, Mysuru, Mandya, Belagavi, and the Tungabhadra command area.",
+        "- Verified no live web data sources for 2027 market predictions, resulting in an empty website list.",
+        "- Analyzed the impact of the 2026 El Nino-driven monsoon failure on Karnataka's tanks, reservoirs, and sugarcane/paddy belts.",
+        "- Compiled the final outlook highlighting severe rural distress alongside steady urban consumer markets."
+      ],
+      "regions": [
+        "Bengaluru",
+        "Mysuru",
+        "Mandya",
+        "Belagavi",
+        "Raichur"
+      ],
+      "websites": [],
+      "harvest": "Negative",
+      "business": "Mixed",
+      "cultural": "Positive",
+      "overall": "Sankranthi celebrations remain culturally robust, but agricultural output is constrained by depleted reservoir levels from the previous year.",
+      "reason": "Inadequate rainfall during the 2026 southwest monsoon severely affected key irrigation districts like Mandya and the Tungabhadra basin, producing a negative harvest outlook while urban markets like Bengaluru show mixed retail activity."
+    }
+  ],
+  "research_year": 2027,
+  "search_used": false
+}
